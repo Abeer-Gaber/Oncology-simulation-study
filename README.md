@@ -18,4 +18,4 @@ https://www.ncbi.nlm.nih.gov/books/NBK596592/
 https://evidence.nejm.org/doi/full/10.1056/EVIDoa2200015
 
 ## link for the shiny app
-https://v23znx-abeer0-mahmoud.shinyapps.io/oncology_project/
+ https://abeermahmoud.shinyapps.io/Oncology_project/
